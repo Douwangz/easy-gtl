@@ -1,0 +1,17 @@
+{
+  "name": "EASY GTL · 休闲版格雷产线工坊",
+  "short_name": "EASY GTL",
+  "description": "MC 1.20.1 GTL 休闲版格雷网页/手机产线搭建游戏：并行多方块、超时空流体管、AE2 样板下单、无线电网与闭环产线计算器。",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1218",
+  "theme_color": "#131820",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

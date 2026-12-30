@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-30T16:38:17.440Z",
+  "sourceRoot": "D:\\minecraft\\PCL\\.minecraft\\versions\\GT New Horizons",
+  "ffmpegUsed": false,
+  "defaultBgmId": "bgm_absolute_zero",
+  "bgm": {
+    "bgm_absolute_zero": {
+      "file": "/assets/audio/bgm_absolute_zero.ogg",
+      "title": "Absolute Zero (GTNH)",
+      "source": "config/",
+      "originalPath": "txloader/load/galacticraftcore/sounds/music/absolutezero.ogg",
+      "sizeBytes": 15527369
+    },
+    "bgm_01": {
+      "file": "/assets/audio/bgm_01.ogg",
+      "title": "C418 · Piano 3",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/music/game/piano3.ogg",
+      "sizeBytes": 2665984
+    },
+    "bgm_02": {
+      "file": "/assets/audio/bgm_02.ogg",
+      "title": "C418 · Hal 4",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/music/game/hal4.ogg",
+      "sizeBytes": 2558252
+    },
+    "bgm_03": {
+      "file": "/assets/audio/bgm_03.ogg",
+      "title": "C418 · Calm 1",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/music/game/calm1.ogg",
+      "sizeBytes": 2530812
+    },
+    "bgm_04": {
+      "file": "/assets/audio/bgm_04.ogg",
+      "title": "Galacticraft · Orbit",
+      "source": "Galacticraft-3.3.13-GTNH.jar",
+      "originalPath": "assets/galacticraftcore/sounds/music/orbit_JC.ogg",
+      "sizeBytes": 1117766
+    }
+  },
+  "sfx": {
+    "ui_click": {
+      "file": "/assets/audio/ui_click.ogg",
+      "source": "gregtech-5.09.51.482.jar",
+      "originalPath": "assets/tectech/sounds/fx_click.ogg",
+      "sizeBytes": 9928
+    },
+    "place_machine": {
+      "file": "/assets/audio/place_machine.ogg",
+      "source": "gregtech-5.09.51.482.jar",
+      "originalPath": "assets/gtceu/sounds/soft_hammer.ogg",
+      "sizeBytes": 4794
+    },
+    "place_multiblock": {
+      "file": "/assets/audio/place_multiblock.ogg",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/random/anvil_use.ogg",
+      "sizeBytes": 13633
+    },
+    "connect_pipe": {
+      "file": "/assets/audio/connect_pipe.ogg",
+      "source": "gregtech-5.09.51.482.jar",
+      "originalPath": "assets/gtceu/sounds/wrench.ogg",
+      "sizeBytes": 6569
+    },
+    "craft_done": {
+      "file": "/assets/audio/craft_done.ogg",
+      "source": "gregtech-5.09.51.482.jar",
+      "originalPath": "assets/gtceu/sounds/forge_hammer.ogg",
+      "sizeBytes": 7675
+    },
+    "collect_item": {
+      "file": "/assets/audio/collect_item.ogg",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/random/orb.ogg",
+      "sizeBytes": 7139
+    },
+    "upgrade_tier": {
+      "file": "/assets/audio/upgrade_tier.ogg",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/random/levelup.ogg",
+      "sizeBytes": 15799
+    },
+    "delete_node": {
+      "file": "/assets/audio/delete_node.ogg",
+      "source": "MC 1.7.10 assets",
+      "originalPath": "minecraft/sounds/random/break.ogg",
+      "sizeBytes": 6551
+    },
+    "alert_warn": {
+      "file": "/assets/audio/alert_warn.ogg",
+      "source": "gregtech-5.09.51.482.jar",
+      "originalPath": "assets/tectech/sounds/fx_alarm.ogg",
+      "sizeBytes": 14122
+    }
+  }
+}
